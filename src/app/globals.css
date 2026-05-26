@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root {
+  --burgundy: #711928;
+  --sand: #FADCA3;
+}
+body{
+  scroll-behavior: smooth;
+}
+
